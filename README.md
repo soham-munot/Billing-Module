@@ -17,7 +17,7 @@ Sign in with any visitor id, email and name; the form calls `pendo.initialize` a
 
 ## Track events
 
-`visitor_initialized`, `invoice_pdf_downloaded`, `payment_method_added`, `promo_applied`, `plan_upgraded`; `pendo.pageLoad` on every route change. Buttons carry `data-pendo` ids for tagging.
+`visitor_initialized`, `invoice_pdf_downloaded`, `payment_method_added`, `promo_applied`, `promo_code_rejected`, `plan_upgraded`; `pendo.pageLoad` on every route change. Buttons carry `data-pendo` ids for tagging.
 
 ## Traffic
 

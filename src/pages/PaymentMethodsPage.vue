@@ -16,6 +16,8 @@ function onApplyPromo() {
   const result = applyPromo(promoCode.value, PLAN_AMOUNT)
   if (!result.ok) {
     promoError.value = result.reason
+    // Failed promo validation: records the attempted code and why it was rejected
+    track('promo_code_rejected', { code: (promoCode.value || '').trim().toUpperCase(), reason: result.reason })
     return
   }
   promoResult.value = result
